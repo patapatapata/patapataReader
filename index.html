@@ -1,187 +1,319 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="ja">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
-    <!-- 【改善】Windows用のデスクトップアプリであることを明確にし、安全性をアピール -->
-    <title>無料PDF比較・検版ソフト「ぱたぱたReaderNope」| Windowsデスクトップ版（ローカル対応）</title>
-    
-    <!-- 【改善】「ファイル流出の心配がない」「ローカル動作」を強調し、Webツールとの差別化を図る -->
-    <meta name="description" content="2枚のPDFを重ねて切り替え、差分を視覚的に自動抽出できる無料のWindows用PDF比較・検版ソフトです。ファイルが外部に送信されないローカル動作で機密文書も安全。同期スクロール、ピクセル単位の画像比較に加え、テキスト比較レポート出力にも対応。">
-    
-    <!-- OGP設定（SNS用） -->
-    <meta property="og:title" content="無料PDF比較ソフト「ぱたぱたReaderNope」">
-    <meta property="og:description" content="重ねて、切り替えて、差分を見つける。のんびり進化してきたWindows用PDF比較ソフト。">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://patapatapata.github.io/patapataReader/"> 
-    <meta property="og:image" content="https://patapatapata.github.io/patapataReader/og-image.png"> 
-    <meta name="twitter:card" content="summary_large_image">
-
-    <!-- ファビコン指定（検索結果のアイコン表示対策） -->
-    <link rel="icon" href="https://patapatapata.github.io/patapataReader/favicon.ico" type="image/x-icon">
-    <link rel="apple-touch-icon" href="https://patapatapata.github.io/patapataReader/apple-touch-icon.png">
-
-    <link rel="stylesheet" href="style.css">
-    <link rel="canonical" href="https://patapatapata.github.io/patapataReader/">
-
-    <!-- 【改善】Googleに「Windows用のソフトウェア」であることを正確に伝える構造化データ -->
-	<script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "SoftwareApplication",
-      "name": "ぱたぱたReaderNope",
-      
-      "downloadUrl": "https://apps.microsoft.com/detail/9P4CDG2FPX5Z",
-      
-      "publishingPrinciples": "https://apps.microsoft.com/detail/9P4CDG2FPX5Z",
-      "publisher": {
-        "@type": "Organization",
-        "name": "Microsoft Store"
-      },
-      
-      "applicationCategory": "BusinessApplication",
-      "operatingSystem": "Windows",
-      "offers": {
-        "@type": "Offer",
-        "price": "0",
-        "priceCurrency": "JPY"
-      },
-      "description": "2枚のPDFを重ねて切り替え、視覚的な画像比較やテキスト比較で差分を確認・レポート出力できる無料のWindows用PDF比較・検版ソフトです。"
-    }
-    </script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ぱたぱたReaderNope | 無料PDF比較・検版ソフト（Windows・ネット接続不要）</title>
+<meta name="description" content="ぱたぱたReaderNopeは、ネットなしで画像もテキストもPDFも比較できる無料のWindows用PDF比較・検版ソフトです。2つのPDFを重ねて切り替える「ぱたぱた」表示、同期スクロール、ピクセル単位の自動比較、赤枠・文字比較レポート、ページずれ自動補正に対応。ファイルは外部に送信されません。旧ぱたぱたReaderから10年以上の歴史。">
+<link rel="canonical" href="https://patapatapata.github.io/patapataReader/">
+<meta property="og:title" content="ぱたぱたReaderNope | ネットなしで、画像もテキストもPDFも、これ一つ">
+<meta property="og:description" content="重ねて、切り替えて、差分を見つける。無料・完全ローカル動作のWindows用PDF比較・検版ソフト。歴史あるのに知名度ないない、ひっそり育成中。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://patapatapata.github.io/patapataReader/">
+<meta property="og:image" content="https://patapatapata.github.io/patapataReader/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.ico" type="image/x-icon">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "ぱたぱたReaderNope",
+  "alternateName": ["ぱたぱたReader", "ぱたぱたリーダー", "patapata Reader", "ReaderNope"],
+  "url": "https://patapatapata.github.io/patapataReader/",
+  "downloadUrl": "https://apps.microsoft.com/detail/9P4CDG2FPX5Z",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Windows",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "JPY" },
+  "description": "ネットなしで画像もテキストもPDFも比較できる無料のWindows用PDF比較・検版ソフト。重ね合わせ表示、同期スクロール、自動比較、赤枠・文字比較レポート、ページずれ自動補正に対応し、ファイルは外部に送信されません。",
+  "featureList": ["PDFの重ね合わせ・切り替え表示", "同期スクロール", "ピクセル単位の自動比較", "赤枠・注釈レポート", "文字比較レポート", "ページずれ自動補正", "画像ファイル比較", "完全ローカル動作"]
+}
+</script>
+<style>
+:root{--blue:#0076be;--blue-dark:#0d346e;--sky:#e8f6ff;--sky2:#cdeffd;--yellow:#ffd400;--pink:#ff5a76;--ink:#22303c;--muted:#5b6b78;--line:#d7e8f2;--radius:20px}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",Meiryo,sans-serif;color:var(--ink);line-height:1.75;background:#f7fcff}
+a{color:var(--blue)}
+img{max-width:100%;height:auto;display:block}
+.wrap{max-width:1120px;margin:0 auto;padding:0 5%}
+header{position:sticky;top:0;z-index:50;background:rgba(0,118,190,.96);color:#fff}
+.header-inner{max-width:1120px;margin:0 auto;padding:12px 5%;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.logo{font-weight:800;font-size:1.25rem;color:#fff;text-decoration:none;white-space:nowrap;line-height:1.3}
+.logo small{display:block;font-size:.68rem;font-weight:600;opacity:.9;letter-spacing:.04em}
+nav{display:flex;gap:18px;align-items:center;font-size:.92rem}
+nav a{color:#fff;text-decoration:none}
+nav a:hover{text-decoration:underline}
+.btn{display:inline-block;padding:13px 26px;border-radius:999px;font-weight:800;text-decoration:none;transition:transform .15s ease,box-shadow .15s ease}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:var(--yellow);color:#4a3500;box-shadow:0 6px 0 #d9a400}
+.btn-ghost{background:#fff;color:var(--blue-dark);border:2px solid var(--blue)}
+.btn-nav{background:#fff;color:var(--blue-dark)!important;padding:8px 18px;border-radius:999px;font-weight:800;white-space:nowrap}
+.hero{background:linear-gradient(180deg,var(--sky2),var(--sky) 65%,#f7fcff);overflow:hidden}
+.hero-inner{display:grid;grid-template-columns:1.15fr .85fr;gap:32px;align-items:center;padding:56px 0 64px}
+.badges{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.badge{background:#fff;border:2px solid var(--blue);color:var(--blue-dark);border-radius:999px;padding:3px 14px;font-size:.85rem;font-weight:800}
+.badge.hot{background:var(--pink);border-color:var(--pink);color:#fff}
+h1{font-size:clamp(2rem,5.2vw,3.4rem);line-height:1.25;color:var(--blue-dark)}
+h1 .catch{display:block;font-size:clamp(1.35rem,3.4vw,2.1rem);margin-top:10px;color:var(--blue)}
+h1 .catch em{font-style:normal;background:linear-gradient(transparent 62%,var(--yellow) 62%)}
+.lead{margin:20px 0 28px;font-size:1.05rem;color:#3c4c59}
+.cta-row{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.cta-note{font-size:.85rem;color:var(--muted);margin-top:12px}
+.credit{display:inline-flex;align-items:center;gap:6px;margin-top:20px;background:rgba(255,255,255,.75);border:2px dashed var(--pink);color:#c22e4a;border-radius:999px;padding:6px 18px;font-weight:800;font-size:.9rem;line-height:1.5}
+.hero-art img{border-radius:28px;box-shadow:0 18px 44px rgba(13,52,110,.22);transform:rotate(1.5deg);background:#fff;padding:28px;width:100%}
+.hero-art figcaption{text-align:center;font-size:.85rem;color:var(--muted);margin-top:12px}
+.trust{background:var(--blue-dark);color:#fff}
+.trust-inner{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;padding:26px 0;text-align:center}
+.trust b{display:block;font-size:1.12rem}
+.trust span{font-size:.85rem;opacity:.88}
+section{padding:64px 0 8px}
+h2{font-size:clamp(1.5rem,3.4vw,2rem);color:var(--blue-dark);line-height:1.4;margin-bottom:14px}
+h2 .kicker{display:block;font-size:.85rem;color:var(--pink);letter-spacing:.14em;font-weight:800;margin-bottom:6px}
+.section-lead{color:#3c4c59;max-width:46em;margin-bottom:30px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px;box-shadow:0 4px 18px rgba(13,52,110,.06)}
+.card .icon{font-size:1.9rem;line-height:1;margin-bottom:12px}
+.card h3{font-size:1.12rem;color:var(--blue-dark);margin-bottom:8px;line-height:1.5}
+.card p{font-size:.95rem;color:#43545f}
+.samples{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.sample{display:flex;gap:16px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:20px;text-decoration:none;color:var(--ink);transition:transform .15s ease,box-shadow .15s ease}
+.sample:hover{transform:translateY(-3px);box-shadow:0 10px 26px rgba(13,52,110,.12)}
+.sample .icon{font-size:1.7rem;line-height:1.4}
+.sample b{color:var(--blue-dark)}
+.sample p{font-size:.92rem;color:#43545f}
+.videos{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.video{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:16px}
+.video h3{font-size:1rem;color:var(--blue-dark);margin-bottom:10px}
+.video .frame{aspect-ratio:16/9;background:#dceef8;border-radius:12px;overflow:hidden}
+.video iframe{width:100%;height:100%;border:0;display:block}
+details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin-bottom:12px}
+summary{font-weight:800;color:var(--blue-dark);cursor:pointer}
+details p{margin-top:8px;color:#43545f;font-size:.96rem}
+.story{background:linear-gradient(180deg,#fff8d6,#fff);border:1px solid #f2e2a0;border-radius:28px;padding:36px}
+.story p{margin-bottom:14px;color:#3c4c59}
+.song{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:20px}
+.final-cta{text-align:center;background:linear-gradient(180deg,var(--sky),var(--sky2));border-radius:28px;padding:48px 24px;margin:56px 0 64px}
+.final-cta p{color:#3c4c59;margin-bottom:26px}
+footer{background:var(--blue-dark);color:#dbeeff;padding:36px 0;font-size:.9rem}
+footer a{color:#fff}
+.footer-links{display:flex;flex-wrap:wrap;gap:10px 22px;margin-bottom:16px}
+.alias{opacity:.75;font-size:.82rem}
+@media(max-width:860px){.hero-inner{grid-template-columns:1fr;padding:40px 0 48px}.grid{grid-template-columns:1fr 1fr}.trust-inner{grid-template-columns:1fr 1fr}nav a:not(.btn-nav){display:none}}
+@media(max-width:560px){.grid,.samples,.videos{grid-template-columns:1fr}.story{padding:26px 20px}.btn{width:100%;text-align:center}.btn-nav{width:auto}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.sample{transition:none}}
+</style>
 </head>
 <body>
+<header>
+  <div class="header-inner">
+    <a class="logo" href="./">ぱたぱたReaderNope<small>無料PDF比較・検版ソフト</small></a>
+    <nav aria-label="ページ内メニュー">
+      <a href="#features">できること</a>
+      <a href="#samples">サンプル</a>
+      <a href="screenshots.html">スクリーンショット</a>
+      <a href="#faq">よくある質問</a>
+      <a class="btn-nav" href="https://apps.microsoft.com/detail/9P4CDG2FPX5Z">無料ダウンロード</a>
+    </nav>
+  </div>
+</header>
 
-    <header class="main-header">
-        <div class="header-inner">
-            <h1 class="main-title">ぱたぱたReaderNope</h1>
-            <a href="https://apps.microsoft.com/detail/9P4CDG2FPX5Z" class="download-link">ダウンロード先</a>
-        </div>
-    </header>
-    <main class="content-wrapper">
-        <section class="sub-section">
-            <!-- 更新履歴の導線を配置 -->
-            <p class="changelog-notice">
-                <a href="screenshots.html">🖼️ スクリーンショット集</a>
-                <a href="UpdateHistory.txt" target="_blank" rel="noopener">📄 更新履歴</a>
-            </p>
-            <p class="body-text">
-				重ねて、切り替えて、差分を見つける。<br>
-				PDF比較ツール「ぱたぱたReaderNope」なら、2つのファイルの「違い」がパッと目に飛び込んできます。<br>
-				面倒な目視チェックを、直感的で確実な「体験」へと変えてみませんか？<br>
-				(文・Gemini、以下同)
-            </p>
-			<div class="pdf-viewer">
-				<iframe src="https://patapatapata.github.io/patapataReader/manual.pdf" width="100%" height="650px">
-					<p>お使いのブラウザではPDFを表示できません。<a href="files/sample.pdf">こちらからダウンロード</a>してご確認ください。</p>
-				</iframe>
-			</div>
-        </section>
-        <section class="sub-section">
-            <h2 class="sub-title">同期スクロール</h2>
-            <p class="body-text">
-				2つのPDFを左右に並べ、片方をスクロールすればもう一方も追従する「同期スクロール機能」を搭載。<br>
-				これにより、ページ数の多い資料でも常に同じ箇所を比較でき、片方のページをめくり直す手間がなくなります。一目で全体を把握しながら、特定の変更点をじっくり追跡できる、ストレスフリーな比較体験を提供します。
-            </p>
-            
-			<div class="video-container">
-				<iframe 
-					src="https://www.youtube.com/embed/tx4deX11zFg" 
-					title="並べてPDFを比較「同期スクロール」" 
-					frameborder="0" 
-					allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
-					referrerpolicy="strict-origin-when-cross-origin" 
-					allowfullscreen>
-				</iframe>
-			</div>
-        </section>
-        <section class="sub-section">
-            <h2 class="sub-title">自動比較・レポート出力</h2>
-            <p class="body-text">
-				2枚のPDFを重ね合わせ、ピクセル単位の差異を自動で抽出します。<br>
-				変更箇所をハイライトした「差分レポート」をワンクリックで出力できるため、校正作業の履歴管理や、クライアントへの修正報告もスムーズに。<br>
-				人間の目による感性と、システムによる厳密なチェックを組み合わせることで、検版作業のクオリティを次なるステージへ引き上げます。<br>
-            </p>
-			<p class="body-text">
-			サンプル［<a href="patapataList.html" target="_blank" rel="noopener noreferrer">ぱたぱた差分リスト</a>］［<a href="akawaku.pdf"target="_blank" rel="noopener noreferrer">元PDFに赤枠追加</a>］［<a href="regular.pdf"target="_blank" rel="noopener noreferrer">□■元と比較結果</a>］
-			</p>
-			<div class="video-container">
-				<iframe 
-					src="https://www.youtube.com/embed/72tAqG9fMbY" 
-					title="PDF差分レポート「ぱたぱた差分リスト」" 
-					frameborder="0" 
-					allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
-					referrerpolicy="strict-origin-when-cross-origin" 
-					allowfullscreen>
-				</iframe>
-			</div>
-        </section>
-		<section class="sub-section">
-            <h2 class="sub-title">文字比較レポート</h2>
-            <p class="body-text">
-                見た目の比較だけでなく、テキストそのものの違いに着目した「文字比較レポート」機能も搭載。<br>
-                2つのPDFからテキストを抽出し、変更・追加・削除された文字箇所を元PDFの上に直接マーキングしてレポート出力します。<br>
-                目視では見落としがちな微細な修正もスッキリ確認可能。ドキュメントの文章チェックをしっかりサポートします。
-            </p>
-			<p class="body-text">
-			サンプル［<a href="text.pdf" target="_blank" rel="noopener noreferrer">文字比較レポート（統合レポート）</a>］［<a href="text2.pdf" target="_blank" rel="noopener noreferrer">文字比較レポート（並列レポート）</a>］
-			</p>
-			<div class="video-container">
-				<iframe 
-					src="https://www.youtube.com/embed/lbVbgw0wvWA" 
-					title="テキスト差分リスト" 
-					frameborder="0" 
-					allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
-					referrerpolicy="strict-origin-when-cross-origin" 
-					allowfullscreen>
-				</iframe>
-			</div>
-        </section>
-		<section class="sub-section">
-			<h2 class="sub-title">ページずれ自動補正</h2>
-			<p class="body-text">
-				「途中に1ページ追加されたせいで、以降のページがすべてズレてしまった……」<br>
-				そんな検版作業の“あるある”なストレスをスマートに解決する「ページずれ自動補正機能」を搭載。<br>
-				総ページ数が異なるファイル同士でも、内容を解析し「ここが同じページだ」と対応関係を自動でマッチング。<br>
-				ズレを“いい感じ”に吸収して補正するため、手動でページ位置を合わせ直す煩わしさから解放されます。
-            </p>
-			<div class="video-container">
-				<iframe 
-					src="https://www.youtube.com/embed/muFkq3SBRKc" 
-					title="ページずれを自動補正して比較" 
-					frameborder="0" 
-					allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
-				</iframe>
-			</div>
-		</section>
-<section class="self-deprecation">
-			<h2 class="sub-title">知る人ぞ知る、というか誰も知らない。ひっそり系ツール</h2>
-			<p class="body-text">
-				初代「ぱたぱたReader」がネットの片隅でひっそりと産声を上げたのは2014年。<br>
-				そこから10年以上という無駄に長い歴史を重ねているにもかかわらず、知名度は一向に上がらず、ユーザー数もごくわずか。<br>
-				「○万人が愛用！」といった華やかなツールたちとは無縁の、見事なまでの日陰の存在です。<br>
-				<br>
-				とはいえ、長年ただ放置していたわけではなく……。<br>
-				開発者が「自分の面倒な検版作業をどうにかしたい」という個人的な思いだけで細々と改良を続けてきた結果、なんとか「それなりに動くツール」には育ちました。<br>
-				決して派手さはありませんが、ページずれ補正や文字比較など、泥臭い作業をほんの少しだけ楽にする機能は備わっている……はずです。<br>
-				<br>
-				職場で使っても、おそらく誰とも被ることはありません。<br>
-				ネットの秘境に佇むこのマイナーツールが、あなたの業務の片隅で、静かにお役に立てれば幸いです。
-			</p>
-			<div class="video-container">
-			<p>ひっそりと歴史を重ねてきた旧ぱたぱたReader（2014-2025）</p>
-				<iframe 
-					src="https://www.youtube.com/embed/V9WC4kexc_I" 
-					title="PataPataReader 紹介動画" 
-					frameborder="0" 
-					allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
-					referrerpolicy="strict-origin-when-cross-origin" 
-					allowfullscreen>
-				</iframe>
-			</div>
-		</section>
-    </main>
+<main>
+<div class="hero">
+  <div class="wrap hero-inner">
+    <div>
+      <div class="badges">
+        <span class="badge hot">完全無料</span>
+        <span class="badge">Windows</span>
+        <span class="badge">ネット接続不要</span>
+        <span class="badge">2014年から育成中</span>
+      </div>
+      <h1>ぱたぱたReaderNope
+        <span class="catch">ネットなしで、<em>画像もテキストもPDFも、これ一つ。</em></span>
+      </h1>
+      <p class="lead">重ねて、切り替えて、差分を見つける。2つのPDFの「違い」が、ぱたぱたと目に飛び込んでくる無料のPDF比較・検版ソフトです。ファイルは外部に送信されないので、機密文書のチェックにもそのまま使えます。</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://apps.microsoft.com/detail/9P4CDG2FPX5Z">Microsoft Storeで無料ダウンロード</a>
+        <a class="btn btn-ghost" href="screenshots.html">スクリーンショットを見る</a>
+      </div>
+      <p class="cta-note">Windows用デスクトップアプリです。比較処理はすべてお使いのPCの中で完結します（オンラインヘルプ表示のみネット接続が必要です）。</p>
+      <p class="credit">✍️ このページの文章とデザインは、AIの Muse が作りました。</p>
+    </div>
+    <figure class="hero-art">
+      <img src="https://patapatapata.github.io/patapataReader/images/patapata00.svg" alt="ぱたぱたReaderの青い鳥のマスコット">
+      <figcaption>歴史あるのに知名度ないない。人気もないない。ひっそりこそこそ育成中 Nope！</figcaption>
+    </figure>
+  </div>
+</div>
 
+<div class="trust">
+  <div class="wrap trust-inner">
+    <div><b>アップロードなし</b><span>完全ローカル動作</span></div>
+    <div><b>画像・テキスト・PDF</b><span>比較はこれ一つで</span></div>
+    <div><b>ページずれ補正</b><span>総ページ数が違ってもOK</span></div>
+    <div><b>10年以上の歴史</b><span>旧ぱたぱたReaderから継続開発</span></div>
+  </div>
+</div>
+
+<section id="features">
+  <div class="wrap">
+    <h2><span class="kicker">FEATURES</span>目視チェックを、直感的で確実な体験へ</h2>
+    <p class="section-lead">検版で本当に面倒なのは、「どこが変わったか」を探すこと。ぱたぱたReaderNopeは、見た目の差分も文字の差分も、探す作業そのものを引き受けます。</p>
+    <div class="grid">
+      <article class="card">
+        <div class="icon" aria-hidden="true">🪽</div>
+        <h3>重ねて、ぱたぱた切り替え</h3>
+        <p>2つのPDFを重ねて表示し、クリックごとに前面を切り替え。変わった箇所だけが、ぱたぱたと浮かび上がります。透過濃度の調整もできます。</p>
+      </article>
+      <article class="card">
+        <div class="icon" aria-hidden="true">🔄</div>
+        <h3>同期スクロール</h3>
+        <p>左右に並べたPDFは、片方をスクロールすればもう一方も追従。拡大率も同期するので、ページ数の多い資料でも常に同じ箇所を見比べられます。</p>
+      </article>
+      <article class="card">
+        <div class="icon" aria-hidden="true">🎯</div>
+        <h3>自動比較・赤枠レポート</h3>
+        <p>ピクセル単位の差異を自動で抽出し、変更箇所を赤枠や注釈で示したレポートを出力。校正の履歴管理や、修正報告にもそのまま使えます。</p>
+      </article>
+      <article class="card">
+        <div class="icon" aria-hidden="true">🔤</div>
+        <h3>文字比較レポート</h3>
+        <p>テキストそのものの変更・追加・削除を抽出して、元PDFの上に直接マーキング。統合レポートと並列レポート、全角半角などの表記ゆれ補正にも対応します。</p>
+      </article>
+      <article class="card">
+        <div class="icon" aria-hidden="true">🧩</div>
+        <h3>ページずれ自動補正</h3>
+        <p>「途中に1ページ追加されたせいで、以降が全部ずれた」——そんな検版あるあるを、内容の対応関係を解析して自動で吸収します。</p>
+      </article>
+      <article class="card">
+        <div class="icon" aria-hidden="true">🖼️</div>
+        <h3>画像ファイルも比較</h3>
+        <p>PDFだけでなく、jpg / tif / bmp / png、さらにpsdファイルの比較も可能。比較画面のキャプチャ保存にも対応しています。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="samples">
+  <div class="wrap">
+    <h2><span class="kicker">SAMPLES</span>レポートのサンプル、置いてあります</h2>
+    <p class="section-lead">言葉で説明するより、実物を見たほうが早いので。ダウンロード前に、どんなレポートが出るか確かめてください。</p>
+    <div class="samples">
+      <a class="sample" href="patapataList.html" target="_blank" rel="noopener noreferrer">
+        <span class="icon" aria-hidden="true">📋</span>
+        <span><b>ぱたぱた差分リスト（HTML）</b><p>単一のHTMLファイルとして出力。ブラウザがあれば、差分をクリックして重ね合わせ表示で確認できます。</p></span>
+      </a>
+      <a class="sample" href="akawaku.pdf" target="_blank" rel="noopener noreferrer">
+        <span class="icon" aria-hidden="true">🟥</span>
+        <span><b>元PDFに赤枠追加（PDF）</b><p>元のPDFをコピーして、差分箇所に赤枠と注釈を追加する形式のレポートです。</p></span>
+      </a>
+      <a class="sample" href="regular.pdf" target="_blank" rel="noopener noreferrer">
+        <span class="icon" aria-hidden="true">□■</span>
+        <span><b>元と比較結果（PDF）</b><p>画像比較レポートの出力例。設定により多様なパターンで出力できます。</p></span>
+      </a>
+      <a class="sample" href="text.pdf" target="_blank" rel="noopener noreferrer">
+        <span class="icon" aria-hidden="true">📝</span>
+        <span><b>文字比較レポート・統合（PDF）</b><p>テキスト差分を1つのPDFに注釈として集約。マージンやページサイズが違っても比較できます。</p></span>
+      </a>
+      <a class="sample" href="text2.pdf" target="_blank" rel="noopener noreferrer">
+        <span class="icon" aria-hidden="true">📄</span>
+        <span><b>文字比較レポート・並列（PDF）</b><p>比較対象を左右に並べ、それぞれに注釈を入れる並列形式のレポートです。</p></span>
+      </a>
+      <a class="sample" href="manual.pdf" target="_blank" rel="noopener noreferrer">
+        <span class="icon" aria-hidden="true">📖</span>
+        <span><b>マニュアル（PDF）</b><p>使い方の全体像はこちら。スクリーンショット集と合わせてどうぞ。</p></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section id="videos">
+  <div class="wrap">
+    <h2><span class="kicker">MOVIES</span>動いているところ</h2>
+    <p class="section-lead">機能ごとの短い紹介動画です。気になるものだけ、つまみ食いしてください。</p>
+    <div class="videos">
+      <article class="video">
+        <h3>並べてPDFを比較「同期スクロール」</h3>
+        <div class="frame"><iframe src="https://www.youtube.com/embed/tx4deX11zFg" title="並べてPDFを比較「同期スクロール」" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+      </article>
+      <article class="video">
+        <h3>PDF差分レポート「ぱたぱた差分リスト」</h3>
+        <div class="frame"><iframe src="https://www.youtube.com/embed/72tAqG9fMbY" title="PDF差分レポート「ぱたぱた差分リスト」" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+      </article>
+      <article class="video">
+        <h3>テキスト差分リスト</h3>
+        <div class="frame"><iframe src="https://www.youtube.com/embed/lbVbgw0wvWA" title="テキスト差分リスト" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+      </article>
+      <article class="video">
+        <h3>ページずれを自動補正して比較</h3>
+        <div class="frame"><iframe src="https://www.youtube.com/embed/muFkq3SBRKc" title="ページずれを自動補正して比較" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <h2><span class="kicker">FAQ</span>よくある質問</h2>
+    <details>
+      <summary>本当に無料ですか？</summary>
+      <p>完全無料です。無料であることが、このツールのアイデンティティです。誰に指示されることなく、のんびりアップデートを続けています。</p>
+    </details>
+    <details>
+      <summary>機密文書を比較しても大丈夫ですか？</summary>
+      <p>比較処理はすべてお使いのPCの中で行われ、ファイルが外部に送信されることはありません。インターネット接続不要の完全ローカル動作です（オンラインヘルプ表示のみネット接続が必要です）。</p>
+    </details>
+    <details>
+      <summary>対応OSは？</summary>
+      <p>Windows用デスクトップアプリです。Microsoft Storeからダウンロードできます。</p>
+    </details>
+    <details>
+      <summary>PDF以外のファイルも比較できますか？</summary>
+      <p>画像ファイル（jpg / tif / bmp / png / psd）の比較にも対応しています。テキストだけを確認したいときは、文字比較機能が便利です。</p>
+    </details>
+    <details>
+      <summary>ページ数が違うPDF同士でも比較できますか？</summary>
+      <p>ページずれ自動補正機能が、内容を解析してページの対応関係を自動でマッチングします。途中にページが追加・削除されていても、手動で位置を合わせ直す必要はありません。</p>
+    </details>
+  </div>
+</section>
+
+<section id="story">
+  <div class="wrap">
+    <div class="story">
+      <h2><span class="kicker">STORY</span>知る人ぞ知る、というか誰も知らない。ひっそり系ツール</h2>
+      <p>まず白状します。このページの文章とデザインは、AIの Muse が作りました。開発者は「いい感じに描き直して」と一言投げただけです。10年以上ツールを作り続けておいて、紹介ページすら自分で書かない。その姿勢こそが、知名度ないないの最大の原因かもしれません。</p>
+      <p>初代「ぱたぱたReader」がネットの片隅でひっそりと産声を上げたのは2014年。そこから10年以上という無駄に長い歴史を重ねているにもかかわらず、知名度は一向に上がらず、ユーザー数もごくわずか。「○万人が愛用！」といった華やかなツールたちとは無縁の、見事なまでの日陰の存在です。宣伝をAIに丸投げする程度の熱意しかないので、まあ当然といえば当然です。</p>
+      <p>とはいえ、長年ただ放置していたわけではなく……。開発者が「自分の面倒な検版作業をどうにかしたい」という個人的な思いだけで細々と改良を続けてきた結果、なんとか「それなりに動くツール」には育ちました。ページ作りはAI任せでも、ページずれ補正や文字比較といった泥臭い機能の作り込みだけは、譲らなかった……はずです。</p>
+      <p>職場で使っても、おそらく誰とも被ることはありません。紹介ページをAIに書かせるようなマイナーツールですが、ネットの秘境に佇むこの一羽が、あなたの業務の片隅で、静かにお役に立てれば幸いです。</p>
+      <p><b>文章・デザイン：Muse</b>（開発者は「いい感じに」と言っただけ）</p>
+      <div class="song">
+        <a class="btn btn-ghost" href="https://youtube.com/shorts/RXCKor5SyTU" target="_blank" rel="noopener noreferrer">🎵 ぱたぱたReaderのうた</a>
+        <a class="btn btn-ghost" href="https://www.youtube.com/watch?v=V9WC4kexc_I" target="_blank" rel="noopener noreferrer">旧ぱたぱたReader（2014–2025）紹介動画</a>
+      </div>
+    </div>
+
+    <div class="final-cta">
+      <h2>無料！無害！無名！！！</h2>
+      <p>目指せ最強の無料PDF比較ツール。まずは一度、ぱたぱたしてみてください。</p>
+      <a class="btn btn-primary" href="https://apps.microsoft.com/detail/9P4CDG2FPX5Z">Microsoft Storeで無料ダウンロード</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-links">
+      <a href="screenshots.html">🖼️ スクリーンショット集</a>
+      <a href="UpdateHistory.txt" target="_blank" rel="noopener">📄 更新履歴</a>
+      <a href="manual.pdf" target="_blank" rel="noopener noreferrer">📖 マニュアル</a>
+      <a href="https://apps.microsoft.com/detail/9P4CDG2FPX5Z">Microsoft Storeでダウンロード</a>
+    </div>
+    <p>ぱたぱたReaderNope — ネットなしで、画像もテキストもPDFも、これ一つ。</p>
+    <p>このページの文章とデザインは、AIの Muse が作りました。</p>
+    <p class="alias">ぱたぱたReader / ぱたぱたリーダー / patapata Reader / ReaderNope とも呼ばれます（呼ばれていません）。</p>
+  </div>
+</footer>
 </body>
 </html>
