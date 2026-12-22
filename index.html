@@ -80,6 +80,7 @@ h2 .kicker{display:block;font-size:.85rem;color:var(--pink);letter-spacing:.14em
 .sample{display:flex;gap:16px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:20px;text-decoration:none;color:var(--ink);transition:transform .15s ease,box-shadow .15s ease}
 .sample:hover{transform:translateY(-3px);box-shadow:0 10px 26px rgba(13,52,110,.12)}
 .sample .icon{font-size:1.7rem;line-height:1.4}
+.sample.featured{grid-column:1/-1;background:linear-gradient(90deg,#fff8d6,#fff);border:2px solid var(--yellow)}
 .sample b{color:var(--blue-dark)}
 .sample p{font-size:.92rem;color:#43545f}
 .videos{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
@@ -199,6 +200,10 @@ footer a{color:#fff}
     <h2><span class="kicker">SAMPLES</span>レポートのサンプル、置いてあります</h2>
     <p class="section-lead">言葉で説明するより、実物を見たほうが早いので。ダウンロード前に、どんなレポートが出るか確かめてください。</p>
     <div class="samples">
+      <a class="sample featured" href="samplePDF.zip" download>
+        <span class="icon" aria-hidden="true">🗂️</span>
+        <span><b>比較用サンプルデータ（ZIP）</b><p>まずは試したい人へ。比較に使えるサンプルPDF一式をZIPで置いてあります。ダウンロードして、ぱたぱたReaderNopeに放り込んでみてください。</p></span>
+      </a>
       <a class="sample" href="patapataList.html" target="_blank" rel="noopener noreferrer">
         <span class="icon" aria-hidden="true">📋</span>
         <span><b>ぱたぱた差分リスト（HTML）</b><p>単一のHTMLファイルとして出力。ブラウザがあれば、差分をクリックして重ね合わせ表示で確認できます。</p></span>
